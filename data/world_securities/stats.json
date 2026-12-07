@@ -1,19 +1,19 @@
 {
- "active": 29497,
+ "active": 29494,
  "by_category": {
   "dr": 361,
   "etf": 8116,
   "funds": 6384,
-  "other": 129,
-  "stocks": 14451,
+  "other": 128,
+  "stocks": 14449,
   "unclassified": 56
  },
  "by_country": {
   "AT": 80,
   "BE": 122,
   "BG": 385,
-  "CA": 4581,
-  "CH": 1544,
+  "CA": 4579,
+  "CH": 1543,
   "CY": 155,
   "CZ": 67,
   "DE": 1980,
@@ -46,19 +46,19 @@
   "—": 1666
  },
  "by_market": {
-  "CA": 4581,
-  "CH": 1537,
+  "CA": 4579,
+  "CH": 1536,
   "EU_UK": 18929,
   "JP": 4450
  },
  "by_market_detail": {
   "CA": {
-   "figi": 4163,
-   "n": 4581,
-   "ticker": 4581,
+   "figi": 4162,
+   "n": 4579,
+   "ticker": 4579,
    "types": {
     "Closed-End Fund": 67,
-    "Common Stock": 2026,
+    "Common Stock": 2025,
     "Debenture": 55,
     "Depositary Receipt": 119,
     "ETF": 1889,
@@ -69,16 +69,16 @@
     "REIT Stock": 39,
     "Right": 2,
     "Unit": 16,
-    "Warrant": 52,
+    "Warrant": 51,
     "—": 56
    }
   },
   "CH": {
-   "figi": 1459,
-   "n": 1537,
-   "ticker": 1537,
+   "figi": 1458,
+   "n": 1536,
+   "ticker": 1536,
    "types": {
-    "Common Stock": 232,
+    "Common Stock": 231,
     "Depositary Receipt": 17,
     "ETF": 296,
     "ETP": 175,
@@ -124,22 +124,22 @@
   }
  },
  "by_primary_source": {
-  "exchange": 10575,
+  "exchange": 10572,
   "home_country": 1004,
   "rlvnt": 16083,
   "single": 438,
   "—": 1397
  },
  "by_region": {
-  "CA": 4581,
-  "CH": 1544,
+  "CA": 4579,
+  "CH": 1543,
   "EU": 16566,
   "JP": 4450,
   "UK": 2356
  },
  "by_type": {
   "Closed-End Fund": 67,
-  "Common Stock": 13906,
+  "Common Stock": 13904,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
@@ -164,7 +164,7 @@
   "Real Estate Fund": 12,
   "Right": 2,
   "Unit": 16,
-  "Warrant": 52,
+  "Warrant": 51,
   "—": 56
  },
  "by_type_source": {
@@ -172,11 +172,11 @@
   "cfi_fca": 2154,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
-  "openfigi": 4163,
+  "openfigi": 4162,
   "six_product_line": 360,
   "six_sec_type": 4,
-  "six_segment": 178,
-  "tmx_symbology": 362,
+  "six_segment": 177,
+  "tmx_symbology": 361,
   "—": 56
  },
  "exchanges": 170,
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-06T14:39:07+00:00",
+ "generated_at": "2026-12-07T17:28:17+00:00",
  "issuers": 13276,
  "mic_samples": {
   "AIMX": {
@@ -289,10 +289,10 @@
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18796,
- "with_isin": 23922,
+ "with_figi": 18794,
+ "with_isin": 23920,
  "with_issuer": 19924,
  "with_lei": 19924,
- "with_share_class_figi": 20331,
- "with_ticker": 20833
+ "with_share_class_figi": 20329,
+ "with_ticker": 20830
 }
