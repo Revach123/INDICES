@@ -3,8 +3,8 @@
  "by_category": {
   "dr": 361,
   "etf": 8145,
-  "funds": 6382,
-  "other": 128,
+  "funds": 6383,
+  "other": 127,
   "stocks": 14442,
   "unclassified": 56
  },
@@ -57,7 +57,7 @@
    "n": 4579,
    "ticker": 4579,
    "types": {
-    "Closed-End Fund": 67,
+    "Closed-End Fund": 68,
     "Common Stock": 2023,
     "Debenture": 55,
     "Depositary Receipt": 119,
@@ -68,7 +68,7 @@
     "Preferred Stock": 253,
     "REIT Stock": 39,
     "Right": 2,
-    "Unit": 16,
+    "Unit": 15,
     "Warrant": 51,
     "—": 56
    }
@@ -138,7 +138,7 @@
   "UK": 2362
  },
  "by_type": {
-  "Closed-End Fund": 67,
+  "Closed-End Fund": 68,
   "Common Stock": 13897,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
@@ -163,7 +163,7 @@
   "REIT Stock": 39,
   "Real Estate Fund": 12,
   "Right": 2,
-  "Unit": 16,
+  "Unit": 15,
   "Warrant": 51,
   "—": 56
  },
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-12T20:59:29+00:00",
+ "generated_at": "2026-12-13T20:16:06+00:00",
  "issuers": 13292,
  "mic_samples": {
   "AIMX": {
