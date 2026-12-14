@@ -1,18 +1,18 @@
 {
- "active": 29514,
+ "active": 29512,
  "by_category": {
   "dr": 361,
   "etf": 8145,
   "funds": 6383,
   "other": 127,
-  "stocks": 14442,
+  "stocks": 14440,
   "unclassified": 56
  },
  "by_country": {
   "AT": 80,
   "BE": 122,
   "BG": 385,
-  "CA": 4579,
+  "CA": 4577,
   "CH": 1543,
   "CY": 155,
   "CZ": 67,
@@ -46,19 +46,19 @@
   "—": 1680
  },
  "by_market": {
-  "CA": 4579,
+  "CA": 4577,
   "CH": 1536,
   "EU_UK": 18949,
   "JP": 4450
  },
  "by_market_detail": {
   "CA": {
-   "figi": 4162,
-   "n": 4579,
-   "ticker": 4579,
+   "figi": 4160,
+   "n": 4577,
+   "ticker": 4577,
    "types": {
     "Closed-End Fund": 68,
-    "Common Stock": 2023,
+    "Common Stock": 2021,
     "Debenture": 55,
     "Depositary Receipt": 119,
     "ETF": 1891,
@@ -124,14 +124,14 @@
   }
  },
  "by_primary_source": {
-  "exchange": 10572,
+  "exchange": 10570,
   "home_country": 1000,
   "rlvnt": 16101,
   "single": 438,
   "—": 1403
  },
  "by_region": {
-  "CA": 4579,
+  "CA": 4577,
   "CH": 1543,
   "EU": 16580,
   "JP": 4450,
@@ -139,7 +139,7 @@
  },
  "by_type": {
   "Closed-End Fund": 68,
-  "Common Stock": 13897,
+  "Common Stock": 13895,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
@@ -172,7 +172,7 @@
   "cfi_fca": 2154,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
-  "openfigi": 4162,
+  "openfigi": 4160,
   "six_product_line": 360,
   "six_sec_type": 4,
   "six_segment": 175,
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-13T20:16:06+00:00",
+ "generated_at": "2026-12-14T23:15:28+00:00",
  "issuers": 13292,
  "mic_samples": {
   "AIMX": {
@@ -285,14 +285,14 @@
    "website": "WWW.TSE.COM"
   }
  },
- "total": 29995,
+ "total": 29996,
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18815,
- "with_isin": 23939,
+ "with_figi": 18813,
+ "with_isin": 23938,
  "with_issuer": 19946,
  "with_lei": 19946,
- "with_share_class_figi": 20356,
- "with_ticker": 20857
+ "with_share_class_figi": 20354,
+ "with_ticker": 20855
 }
