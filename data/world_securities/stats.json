@@ -1,18 +1,18 @@
 {
- "active": 29512,
+ "active": 29511,
  "by_category": {
   "dr": 361,
   "etf": 8145,
   "funds": 6383,
   "other": 127,
-  "stocks": 14442,
+  "stocks": 14441,
   "unclassified": 54
  },
  "by_country": {
   "AT": 80,
   "BE": 122,
   "BG": 385,
-  "CA": 4578,
+  "CA": 4579,
   "CH": 1543,
   "CY": 155,
   "CZ": 67,
@@ -40,25 +40,25 @@
   "PL": 808,
   "PT": 50,
   "RO": 316,
-  "SE": 995,
+  "SE": 993,
   "SI": 24,
   "SK": 31,
   "—": 1680
  },
  "by_market": {
-  "CA": 4578,
+  "CA": 4579,
   "CH": 1536,
-  "EU_UK": 18948,
+  "EU_UK": 18946,
   "JP": 4450
  },
  "by_market_detail": {
   "CA": {
-   "figi": 4163,
-   "n": 4578,
-   "ticker": 4578,
+   "figi": 4164,
+   "n": 4579,
+   "ticker": 4579,
    "types": {
     "Closed-End Fund": 68,
-    "Common Stock": 2024,
+    "Common Stock": 2025,
     "Debenture": 55,
     "Depositary Receipt": 119,
     "ETF": 1891,
@@ -90,11 +90,11 @@
    }
   },
   "EU_UK": {
-   "figi": 8745,
-   "n": 18948,
-   "ticker": 10291,
+   "figi": 8744,
+   "n": 18946,
+   "ticker": 10290,
    "types": {
-    "Common Stock": 7746,
+    "Common Stock": 7744,
     "Convertible Common": 4,
     "Convertible Preferred": 1,
     "Depositary Receipt": 225,
@@ -124,22 +124,22 @@
   }
  },
  "by_primary_source": {
-  "exchange": 10571,
+  "exchange": 10572,
   "home_country": 1000,
-  "rlvnt": 16100,
+  "rlvnt": 16098,
   "single": 438,
   "—": 1403
  },
  "by_region": {
-  "CA": 4578,
+  "CA": 4579,
   "CH": 1543,
-  "EU": 16579,
+  "EU": 16577,
   "JP": 4450,
   "UK": 2362
  },
  "by_type": {
   "Closed-End Fund": 68,
-  "Common Stock": 13897,
+  "Common Stock": 13896,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
@@ -168,11 +168,11 @@
   "—": 54
  },
  "by_type_source": {
-  "cfi_esma": 17791,
+  "cfi_esma": 17789,
   "cfi_fca": 2154,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
-  "openfigi": 4163,
+  "openfigi": 4164,
   "six_product_line": 360,
   "six_sec_type": 4,
   "six_segment": 175,
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-16T16:16:52+00:00",
+ "generated_at": "2026-12-17T11:53:05+00:00",
  "issuers": 13292,
  "mic_samples": {
   "AIMX": {
@@ -285,14 +285,14 @@
    "website": "WWW.TSE.COM"
   }
  },
- "total": 29999,
+ "total": 30000,
  "unmapped_figi_types": {
   "Receipt": 1
  },
  "with_figi": 18815,
- "with_isin": 23936,
- "with_issuer": 19945,
- "with_lei": 19945,
+ "with_isin": 23934,
+ "with_issuer": 19943,
+ "with_lei": 19943,
  "with_share_class_figi": 20356,
  "with_ticker": 20855
 }
