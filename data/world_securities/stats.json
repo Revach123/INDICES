@@ -1,11 +1,11 @@
 {
- "active": 29527,
+ "active": 29526,
  "by_category": {
   "dr": 361,
   "etf": 8166,
   "funds": 6392,
   "other": 127,
-  "stocks": 14427,
+  "stocks": 14426,
   "unclassified": 54
  },
  "by_country": {
@@ -13,7 +13,7 @@
   "BE": 122,
   "BG": 385,
   "CA": 4580,
-  "CH": 1542,
+  "CH": 1541,
   "CY": 155,
   "CZ": 67,
   "DE": 1978,
@@ -47,7 +47,7 @@
  },
  "by_market": {
   "CA": 4580,
-  "CH": 1535,
+  "CH": 1534,
   "EU_UK": 18962,
   "JP": 4450
  },
@@ -74,11 +74,11 @@
    }
   },
   "CH": {
-   "figi": 1457,
-   "n": 1535,
-   "ticker": 1535,
+   "figi": 1456,
+   "n": 1534,
+   "ticker": 1534,
    "types": {
-    "Common Stock": 231,
+    "Common Stock": 230,
     "Depositary Receipt": 17,
     "ETF": 296,
     "ETP": 175,
@@ -124,7 +124,7 @@
   }
  },
  "by_primary_source": {
-  "exchange": 10572,
+  "exchange": 10571,
   "home_country": 1001,
   "rlvnt": 16096,
   "single": 437,
@@ -132,14 +132,14 @@
  },
  "by_region": {
   "CA": 4580,
-  "CH": 1542,
+  "CH": 1541,
   "EU": 16598,
   "JP": 4450,
   "UK": 2357
  },
  "by_type": {
   "Closed-End Fund": 68,
-  "Common Stock": 13883,
+  "Common Stock": 13882,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
@@ -169,7 +169,7 @@
  },
  "by_type_source": {
   "cfi_esma": 17809,
-  "cfi_fca": 2150,
+  "cfi_fca": 2149,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
   "openfigi": 4165,
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-20T11:04:27+00:00",
+ "generated_at": "2026-12-21T13:28:13+00:00",
  "issuers": 13296,
  "mic_samples": {
   "AIMX": {
@@ -289,10 +289,10 @@
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18794,
- "with_isin": 23954,
- "with_issuer": 19959,
- "with_lei": 19959,
- "with_share_class_figi": 20356,
- "with_ticker": 20854
+ "with_figi": 18793,
+ "with_isin": 23953,
+ "with_issuer": 19958,
+ "with_lei": 19958,
+ "with_share_class_figi": 20355,
+ "with_ticker": 20853
 }
