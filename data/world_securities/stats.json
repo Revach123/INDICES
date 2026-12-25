@@ -5,8 +5,8 @@
   "etf": 8166,
   "funds": 6392,
   "other": 125,
-  "stocks": 14424,
-  "unclassified": 53
+  "stocks": 14425,
+  "unclassified": 52
  },
  "by_country": {
   "AT": 79,
@@ -53,12 +53,12 @@
  },
  "by_market_detail": {
   "CA": {
-   "figi": 4167,
+   "figi": 4168,
    "n": 4580,
    "ticker": 4580,
    "types": {
     "Closed-End Fund": 68,
-    "Common Stock": 2030,
+    "Common Stock": 2031,
     "Debenture": 55,
     "Depositary Receipt": 119,
     "ETF": 1891,
@@ -70,7 +70,7 @@
     "Right": 1,
     "Unit": 14,
     "Warrant": 51,
-    "—": 53
+    "—": 52
    }
   },
   "CH": {
@@ -139,7 +139,7 @@
  },
  "by_type": {
   "Closed-End Fund": 68,
-  "Common Stock": 13881,
+  "Common Stock": 13882,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
@@ -165,19 +165,19 @@
   "Right": 1,
   "Unit": 14,
   "Warrant": 51,
-  "—": 53
+  "—": 52
  },
  "by_type_source": {
   "cfi_esma": 17804,
   "cfi_fca": 2149,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
-  "openfigi": 4167,
+  "openfigi": 4168,
   "six_product_line": 359,
   "six_sec_type": 4,
   "six_segment": 175,
   "tmx_symbology": 360,
-  "—": 53
+  "—": 52
  },
  "exchanges": 170,
  "failed_markets": {},
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-24T12:44:59+00:00",
+ "generated_at": "2026-12-25T12:33:09+00:00",
  "issuers": 13293,
  "mic_samples": {
   "AIMX": {
@@ -289,10 +289,10 @@
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18796,
+ "with_figi": 18797,
  "with_isin": 23944,
  "with_issuer": 19953,
  "with_lei": 19953,
- "with_share_class_figi": 20359,
+ "with_share_class_figi": 20360,
  "with_ticker": 20855
 }
