@@ -90,9 +90,9 @@
    }
   },
   "EU_UK": {
-   "figi": 8720,
+   "figi": 8726,
    "n": 18969,
-   "ticker": 10290,
+   "ticker": 10296,
    "types": {
     "Common Stock": 7725,
     "Convertible Common": 4,
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-26T11:53:26+00:00",
+ "generated_at": "2026-12-27T12:00:19+00:00",
  "issuers": 13297,
  "mic_samples": {
   "AIMX": {
@@ -289,10 +289,10 @@
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18793,
+ "with_figi": 18799,
  "with_isin": 23963,
  "with_issuer": 19966,
  "with_lei": 19966,
- "with_share_class_figi": 20359,
- "with_ticker": 20854
+ "with_share_class_figi": 20365,
+ "with_ticker": 20860
 }
