@@ -1,11 +1,11 @@
 {
- "active": 29532,
+ "active": 29529,
  "by_category": {
   "dr": 361,
-  "etf": 8177,
+  "etf": 8175,
   "funds": 6394,
   "other": 125,
-  "stocks": 14423,
+  "stocks": 14422,
   "unclassified": 52
  },
  "by_country": {
@@ -13,7 +13,7 @@
   "BE": 122,
   "BG": 385,
   "CA": 4579,
-  "CH": 1541,
+  "CH": 1539,
   "CY": 155,
   "CZ": 67,
   "DE": 1982,
@@ -40,15 +40,15 @@
   "PL": 810,
   "PT": 50,
   "RO": 315,
-  "SE": 992,
+  "SE": 991,
   "SI": 24,
   "SK": 31,
   "—": 1704
  },
  "by_market": {
   "CA": 4579,
-  "CH": 1534,
-  "EU_UK": 18969,
+  "CH": 1532,
+  "EU_UK": 18968,
   "JP": 4450
  },
  "by_market_detail": {
@@ -74,14 +74,14 @@
    }
   },
   "CH": {
-   "figi": 1456,
-   "n": 1534,
-   "ticker": 1534,
+   "figi": 1454,
+   "n": 1532,
+   "ticker": 1532,
    "types": {
     "Common Stock": 230,
     "Depositary Receipt": 17,
     "ETF": 296,
-    "ETP": 175,
+    "ETP": 173,
     "Investment Fund": 764,
     "Other Fund": 30,
     "Participation Certificate": 1,
@@ -90,11 +90,11 @@
    }
   },
   "EU_UK": {
-   "figi": 8726,
-   "n": 18969,
-   "ticker": 10296,
+   "figi": 8724,
+   "n": 18968,
+   "ticker": 10294,
    "types": {
-    "Common Stock": 7725,
+    "Common Stock": 7724,
     "Convertible Common": 4,
     "Convertible Preferred": 1,
     "Depositary Receipt": 225,
@@ -124,29 +124,29 @@
   }
  },
  "by_primary_source": {
-  "exchange": 10570,
+  "exchange": 10568,
   "home_country": 999,
-  "rlvnt": 16103,
+  "rlvnt": 16102,
   "single": 436,
   "—": 1424
  },
  "by_region": {
   "CA": 4579,
-  "CH": 1541,
-  "EU": 16607,
+  "CH": 1539,
+  "EU": 16606,
   "JP": 4450,
   "UK": 2355
  },
  "by_type": {
   "Closed-End Fund": 68,
-  "Common Stock": 13881,
+  "Common Stock": 13880,
   "Convertible Common": 4,
   "Convertible Preferred": 1,
   "Debenture": 55,
   "Depositary Receipt": 361,
   "ETF": 7979,
   "ETN": 23,
-  "ETP": 175,
+  "ETP": 173,
   "Fund of Funds": 86,
   "Hedge Fund": 117,
   "Investment Fund": 4240,
@@ -168,14 +168,14 @@
   "—": 52
  },
  "by_type_source": {
-  "cfi_esma": 17820,
+  "cfi_esma": 17819,
   "cfi_fca": 2146,
   "jpx_section": 4427,
   "jpx_section+etn_list": 23,
   "openfigi": 4167,
   "six_product_line": 358,
   "six_sec_type": 4,
-  "six_segment": 175,
+  "six_segment": 173,
   "tmx_symbology": 360,
   "—": 52
  },
@@ -190,7 +190,7 @@
    "KBLM|OTFS|ACTIVE": 2
   }
  },
- "generated_at": "2026-12-29T13:53:31+00:00",
+ "generated_at": "2026-12-30T13:05:34+00:00",
  "issuers": 13298,
  "mic_samples": {
   "AIMX": {
@@ -289,10 +289,10 @@
  "unmapped_figi_types": {
   "Receipt": 1
  },
- "with_figi": 18798,
- "with_isin": 23962,
- "with_issuer": 19966,
- "with_lei": 19966,
- "with_share_class_figi": 20364,
- "with_ticker": 20859
+ "with_figi": 18794,
+ "with_isin": 23959,
+ "with_issuer": 19965,
+ "with_lei": 19965,
+ "with_share_class_figi": 20360,
+ "with_ticker": 20855
 }
